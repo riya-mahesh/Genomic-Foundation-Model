@@ -42,7 +42,7 @@ export TOKENIZERS_PARALLELISM=false
 
 # ── WandB ─────────────────────────────────────────────────────────────────────
 export WANDB_PROJECT=phylo-llm
-export WANDB_API_KEY=ae9049d442db2ba3fa77f7928c1dae68353b3762
+export WANDB_API_KEY=xyz1234
 
 # ── Project root ──────────────────────────────────────────────────────────────
 cd /gpfs/data/brandeslab/Project/HuggingfaceTransformer/
